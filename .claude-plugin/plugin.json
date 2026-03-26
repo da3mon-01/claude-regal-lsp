@@ -1,0 +1,10 @@
+{
+    "name": "regal-lsp",
+    "description": "Regal LSP for Rego Code analysis",
+    "version": "1.0.0",
+    "author": {
+        "name": "Gabor Schaffer"
+    },
+    "license": "MIT",
+    "keywords": ["rego", "lsp", "opa", "open policy agent"]
+}
